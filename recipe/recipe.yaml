@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.0"
+  version: "1.0.1"
 
 package:
   name: noaa-coops
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/n/noaa-coops/noaa_coops-${{ version }}.tar.gz
-  sha256: 545ee6627699d909e4d035fae14f5cd8f43598ccd6324e88840d6aa181003fde
+  sha256: 75230494cdbc930fa8fe1d08b1f19fbbf397605b5da5444ecb1dbcdaeab1ccb5
 
 build:
   number: 0
